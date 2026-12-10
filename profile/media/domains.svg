@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Five domains — all online</title>
+  <desc id="d">Software development, AI and machine learning, algorithmic trading, enterprise architecture, and blockchain, each shown as an online console panel with a verified readiness bar.</desc>
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6A2F"/>
+      <stop offset="0.35" stop-color="#E8C77A"/>
+      <stop offset="0.5" stop-color="#F6E6B0"/>
+      <stop offset="0.65" stop-color="#E8C77A"/>
+      <stop offset="1" stop-color="#8A6A2F"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C9A24B" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C9A24B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8C77A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E8C77A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E8C77A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8A6A2F" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern></defs>
+  <style>
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    .spin{animation:spin 14s linear infinite}
+    .grow{transform-box:fill-box;transform-origin:left center;animation:grow 4s cubic-bezier(.2,.8,.2,1) infinite}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes grow{0%{transform:scaleX(0)}45%,100%{transform:scaleX(1)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <g transform="translate(23,43) scale(.82)">
+    <rect x="0.5" y="0.5" width="269" height="259" rx="10" fill="#050505" stroke="#8A6A2F"/>
+    <path d="M0 26V10Q0 0 10 0H40" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <path d="M270 234V250Q270 260 260 260H230" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#8A6A2F">DOM-01</text>
+    <circle class="pulse" style="animation-delay:0.0s" cx="182" cy="30" r="4" fill="#7BE3A6"/>
+    <text x="246" y="34" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#7BE3A6">ONLINE</text>
+    <g transform="translate(46,92)" fill="none" stroke="url(#foil)" stroke-width="2" stroke-linejoin="round">
+      <circle r="28" stroke="#8A6A2F" stroke-dasharray="3 5" class="spin" style="transform-origin:0 0"/>
+      <path d="M0 -18L16 0L0 18L-16 0Z M-8 0H8"/>
+    </g>
+    <text x="24" y="160" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">SOFTWARE</text>
+    <text x="24" y="184" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">DEVELOPMENT</text>
+    <text x="24" y="208" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#C9A24B">systems · services · platforms</text>
+    <rect x="24" y="226" width="222" height="6" rx="3" fill="#8A6A2F" fill-opacity="0.25"/>
+    <rect x="24" y="226" width="182" height="6" rx="3" fill="url(#foil)" class="grow" style="animation-delay:0.0s"/>
+    <text x="246" y="252" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#8A6A2F">READINESS · VERIFIED</text>
+  </g>
+  <g transform="translate(256,43) scale(.82)">
+    <rect x="0.5" y="0.5" width="269" height="259" rx="10" fill="#050505" stroke="#8A6A2F"/>
+    <path d="M0 26V10Q0 0 10 0H40" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <path d="M270 234V250Q270 260 260 260H230" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#8A6A2F">DOM-02</text>
+    <circle class="pulse" style="animation-delay:0.6s" cx="182" cy="30" r="4" fill="#7BE3A6"/>
+    <text x="246" y="34" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#7BE3A6">ONLINE</text>
+    <g transform="translate(46,92)" fill="none" stroke="url(#foil)" stroke-width="2" stroke-linejoin="round">
+      <circle r="28" stroke="#8A6A2F" stroke-dasharray="3 5" class="spin" style="transform-origin:0 0"/>
+      <path d="M0 -18L16 0L0 18L-16 0Z M0 -8V8 M-8 0H8"/>
+    </g>
+    <text x="24" y="160" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">AI &amp; MACHINE</text>
+    <text x="24" y="184" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">LEARNING</text>
+    <text x="24" y="208" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#C9A24B">mlops · models · generative</text>
+    <rect x="24" y="226" width="222" height="6" rx="3" fill="#8A6A2F" fill-opacity="0.25"/>
+    <rect x="24" y="226" width="164" height="6" rx="3" fill="url(#foil)" class="grow" style="animation-delay:0.6s"/>
+    <text x="246" y="252" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#8A6A2F">READINESS · VERIFIED</text>
+  </g>
+  <g transform="translate(489,43) scale(.82)">
+    <rect x="0.5" y="0.5" width="269" height="259" rx="10" fill="#050505" stroke="#8A6A2F"/>
+    <path d="M0 26V10Q0 0 10 0H40" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <path d="M270 234V250Q270 260 260 260H230" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#8A6A2F">DOM-03</text>
+    <circle class="pulse" style="animation-delay:1.2s" cx="182" cy="30" r="4" fill="#7BE3A6"/>
+    <text x="246" y="34" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#7BE3A6">ONLINE</text>
+    <g transform="translate(46,92)" fill="none" stroke="url(#foil)" stroke-width="2" stroke-linejoin="round">
+      <circle r="28" stroke="#8A6A2F" stroke-dasharray="3 5" class="spin" style="transform-origin:0 0"/>
+      <path d="M-16 10L-6 -2L2 6L16 -12"/>
+    </g>
+    <text x="24" y="160" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">ALGORITHMIC</text>
+    <text x="24" y="184" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">TRADING</text>
+    <text x="24" y="208" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#C9A24B">alpha · execution · risk</text>
+    <rect x="24" y="226" width="222" height="6" rx="3" fill="#8A6A2F" fill-opacity="0.25"/>
+    <rect x="24" y="226" width="199" height="6" rx="3" fill="url(#foil)" class="grow" style="animation-delay:1.2s"/>
+    <text x="246" y="252" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#8A6A2F">READINESS · VERIFIED</text>
+  </g>
+  <g transform="translate(722,43) scale(.82)">
+    <rect x="0.5" y="0.5" width="269" height="259" rx="10" fill="#050505" stroke="#8A6A2F"/>
+    <path d="M0 26V10Q0 0 10 0H40" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <path d="M270 234V250Q270 260 260 260H230" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#8A6A2F">DOM-04</text>
+    <circle class="pulse" style="animation-delay:1.7999999999999998s" cx="182" cy="30" r="4" fill="#7BE3A6"/>
+    <text x="246" y="34" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#7BE3A6">ONLINE</text>
+    <g transform="translate(46,92)" fill="none" stroke="url(#foil)" stroke-width="2" stroke-linejoin="round">
+      <circle r="28" stroke="#8A6A2F" stroke-dasharray="3 5" class="spin" style="transform-origin:0 0"/>
+      <path d="M-14 14V-6L0 -16L14 -6V14Z M-6 14V2H6V14"/>
+    </g>
+    <text x="24" y="160" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">ENTERPRISE</text>
+    <text x="24" y="184" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">ARCHITECTURE</text>
+    <text x="24" y="208" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#C9A24B">blueprints · estates · governance</text>
+    <rect x="24" y="226" width="222" height="6" rx="3" fill="#8A6A2F" fill-opacity="0.25"/>
+    <rect x="24" y="226" width="186" height="6" rx="3" fill="url(#foil)" class="grow" style="animation-delay:1.7999999999999998s"/>
+    <text x="246" y="252" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#8A6A2F">READINESS · VERIFIED</text>
+  </g>
+  <g transform="translate(955,43) scale(.82)">
+    <rect x="0.5" y="0.5" width="269" height="259" rx="10" fill="#050505" stroke="#8A6A2F"/>
+    <path d="M0 26V10Q0 0 10 0H40" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <path d="M270 234V250Q270 260 260 260H230" fill="none" stroke="#E8C77A" stroke-width="2"/>
+    <text x="24" y="34" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#8A6A2F">DOM-05</text>
+    <circle class="pulse" style="animation-delay:2.4s" cx="182" cy="30" r="4" fill="#7BE3A6"/>
+    <text x="246" y="34" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#7BE3A6">ONLINE</text>
+    <g transform="translate(46,92)" fill="none" stroke="url(#foil)" stroke-width="2" stroke-linejoin="round">
+      <circle r="28" stroke="#8A6A2F" stroke-dasharray="3 5" class="spin" style="transform-origin:0 0"/>
+      <path d="M-20 -7h13v14h-13Z M7 -7h13v14h-13Z M-7 0H7 M-13.5 -7V-13h27V-7"/>
+    </g>
+    <text x="24" y="160" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">BLOCKCHAIN</text>
+    <text x="24" y="184" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="url(#foil)">ENGINEERING</text>
+    <text x="24" y="208" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#C9A24B">nodes · contracts · payments</text>
+    <rect x="24" y="226" width="222" height="6" rx="3" fill="#8A6A2F" fill-opacity="0.25"/>
+    <rect x="24" y="226" width="176" height="6" rx="3" fill="url(#foil)" class="grow" style="animation-delay:2.4s"/>
+    <text x="246" y="252" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#8A6A2F">READINESS · VERIFIED</text>
+  </g>
+</svg>

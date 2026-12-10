@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="03 THE METHOD">
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6A2F"/>
+      <stop offset="0.35" stop-color="#E8C77A"/>
+      <stop offset="0.5" stop-color="#F6E6B0"/>
+      <stop offset="0.65" stop-color="#E8C77A"/>
+      <stop offset="1" stop-color="#8A6A2F"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C9A24B" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C9A24B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8C77A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E8C77A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E8C77A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8A6A2F" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern></defs>
+  <style>
+    .run{animation:run 4.5s cubic-bezier(.6,0,.4,1) infinite}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    @keyframes run{0%{transform:translateX(0)}100%{transform:translateX(860px)}}
+    @keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="63" rx="8" fill="#050505" stroke="#8A6A2F"/>
+  <polygon class="pulse" points="30,32 40,22 50,32 40,42" fill="url(#foil)"/>
+  <text x="66" y="40" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="3" fill="#C9A24B">03 //</text>
+  <text x="140" y="41" font-family="'Futura','Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="url(#foil)">THE METHOD</text>
+  <line x1="320" y1="32" x2="1000" y2="32" stroke="#8A6A2F" stroke-opacity="0.5" stroke-dasharray="2 6"/>
+  <g class="run"><rect x="320" y="30" width="40" height="4" rx="2" fill="#E8C77A"/></g>
+  <text x="1176" y="38" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#8A6A2F">11 STAGES · 2 GATES</text>
+</svg>

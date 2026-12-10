@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-labelledby="t d">
+  <title id="t">The eleven-stage delivery procedure</title>
+  <desc id="d">Eleven diamond nodes from Brief to Review on one rail. Stage five, Readiness, and stage seven, Dry run, are gates. A signal pulse travels the rail.</desc>
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6A2F"/>
+      <stop offset="0.35" stop-color="#E8C77A"/>
+      <stop offset="0.5" stop-color="#F6E6B0"/>
+      <stop offset="0.65" stop-color="#E8C77A"/>
+      <stop offset="1" stop-color="#8A6A2F"/>
+      <animate attributeName="x1" values="-1;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C9A24B" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#C9A24B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8C77A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E8C77A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#E8C77A" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8A6A2F" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern></defs>
+  <style>
+    .spin{animation:spin 10s linear infinite}
+    .lit{animation:lit 4.4s ease-in-out infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes lit{0%,100%{filter:none}8%{fill:#8A6A2F}16%{fill:#050505}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="0.5" y="0.5" width="1199" height="229" rx="12" fill="#050505" stroke="#8A6A2F"/>
+  <rect width="1200" height="230" rx="12" fill="url(#grid)"/>
+  <text x="30" y="36" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3" fill="#C9A24B">PROCEDURE · 11 STAGES · FIXED ORDER</text>
+  <text x="1170" y="36" text-anchor="end" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3" fill="#8A6A2F">GATES: 05 · 07</text>
+  <path d="M70 110H1130" stroke="#8A6A2F" stroke-width="2"/>
+  <path d="M70 110H1130" stroke="url(#foil)" stroke-width="2" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" values="0;-160" dur="3s" repeatCount="indefinite"/>
+  </path>
+    <polygon points="70,94 86,110 70,126 54,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:0.0s"/>
+    <text x="70" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">1</text>
+    <text x="70" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">BRIEF</text>
+    <polygon points="176,94 192,110 176,126 160,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:0.4s"/>
+    <text x="176" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">2</text>
+    <text x="176" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">PRECEDENT</text>
+    <polygon points="282,94 298,110 282,126 266,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:0.8s"/>
+    <text x="282" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">3</text>
+    <text x="282" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">INTEL</text>
+    <polygon points="388,94 404,110 388,126 372,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:1.2000000000000002s"/>
+    <text x="388" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">4</text>
+    <text x="388" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">FEASIBILITY</text>
+    <circle cx="494" cy="110" r="28" fill="none" stroke="#E8C77A" stroke-dasharray="3 4" class="spin" style="transform-origin:494px 110px"/><polygon points="494,91 513,110 494,129 475,110" fill="#050505" stroke="#F6E6B0" stroke-width="2" class="lit" style="animation-delay:1.6s"/>
+    <text x="494" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">5</text>
+    <text x="494" y="158" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#E8C77A">READINESS</text>
+    <polygon points="600,94 616,110 600,126 584,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:2.0s"/>
+    <text x="600" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">6</text>
+    <text x="600" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">ASSEMBLY</text>
+    <circle cx="706" cy="110" r="28" fill="none" stroke="#E8C77A" stroke-dasharray="3 4" class="spin" style="transform-origin:706px 110px"/><polygon points="706,91 725,110 706,129 687,110" fill="#050505" stroke="#F6E6B0" stroke-width="2" class="lit" style="animation-delay:2.4000000000000004s"/>
+    <text x="706" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">7</text>
+    <text x="706" y="158" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#E8C77A">DRY RUN</text>
+    <polygon points="812,94 828,110 812,126 796,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:2.8000000000000003s"/>
+    <text x="812" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">8</text>
+    <text x="812" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">TERMS</text>
+    <polygon points="918,94 934,110 918,126 902,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:3.2s"/>
+    <text x="918" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">9</text>
+    <text x="918" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">DELIVERY</text>
+    <polygon points="1024,94 1040,110 1024,126 1008,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:3.6s"/>
+    <text x="1024" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">10</text>
+    <text x="1024" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">ASSURANCE</text>
+    <polygon points="1130,94 1146,110 1130,126 1114,110" fill="#050505" stroke="#C9A24B" stroke-width="2" class="lit" style="animation-delay:4.0s"/>
+    <text x="1130" y="114" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" fill="#F6E6B0">11</text>
+    <text x="1130" y="152" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="1" fill="#C9A24B">REVIEW</text>
+  <circle r="5" fill="#F6E6B0">
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M70 110H1130"/>
+  </circle>
+  <circle r="12" fill="#E8C77A" fill-opacity="0.25">
+    <animateMotion dur="4.4s" repeatCount="indefinite" path="M70 110H1130"/>
+  </circle>
+  <text x="600" y="208" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#8A6A2F">NO DELIVERY BEGINS BEFORE A DRY RUN HAS ACTUALLY RUN</text>
+</svg>
